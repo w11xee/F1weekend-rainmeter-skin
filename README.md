@@ -13,6 +13,10 @@ The skin features Red Bull Racing-inspired styling, with Max Verstappen highligh
 
 **Untested:** Max should also appear in a separate highlighted row whenever he is outside the top three.
 
+**IMPORTANT!!!**
+
+If the information takes a long time to load or gets stuck loading indefinitely, simply unload and reload the skin once or a few times.
+
 RU
 Написанный полностью через бесплатный Z.ai GLM 5.3 скин для rainmeter
 Внутри него информация о предстоящих гран-при.
@@ -20,3 +24,6 @@ RU
  - Показывает конфигурацию трассы, на которой будет следующий гран при либо текущий, так же учитывает тесты в феврале.
  - Так же показывает первую тройку чемпионата пилотов.
 Стилизован скин под команду RedBull, так же в чемпионате пилотов выделяется Макс Ферстаппен. (Не проверено: Макс должен выделятся на любом другом месте ниже первой тройки)
+
+ВАЖНО!!!
+Если у вас проблема, что загрузка информации идет долго или бесконечно, просто выключите и включите скин один или несколько раз. 
