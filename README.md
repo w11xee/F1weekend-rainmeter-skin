@@ -1,2 +1,20 @@
 # F1weekend-rainmeter-skin
-EN: Red Bull-inspired Rainmeter widget for F1 fans: race countdowns, session schedules, track info, weather, standings and a Max Verstappen highlight.  RU: Виджет Rainmeter в стиле Red Bull для фанатов Ф1: отсчёт до гонок, расписание, трассы, погода, зачёт и выделение Макса Ферстаппена.
+Написанный полностью через бесплатный Z.ai GLM 5.3 скин для rainmeter
+Внутри него информация о предстоящих гран-при.
+ - Показывает дату, время проведения и погоду. (погода не протестирована, так что могут быть баги)
+ - Показывает конфигурацию трассы, на которой будет следующий гран при либо текущий, так же учитывает тесты в феврале.
+ - Так же показывает первую тройку чемпионата пилотов.
+Стилизован скин под команду RedBull, так же в чемпионате пилотов выделяется Макс Ферстаппен. (Не проверено: Макс должен выделятся на любом другом месте ниже первой тройки)
+
+EN
+A Rainmeter skin created entirely with the help of free Z.ai GLM 5.3.
+
+It provides information about upcoming Formula 1 Grand Prix weekends.
+
+- Displays event dates, session times and weather forecasts. (Weather functionality has not been tested yet, so bugs may occur.)
+- Shows the circuit layout and information for the next or currently ongoing Grand Prix, including the February pre-season tests.
+- Displays the top three drivers in the Drivers' Championship.
+
+The skin features Red Bull Racing-inspired styling, with Max Verstappen highlighted in the Drivers' Championship standings.
+
+**Untested:** Max should also appear in a separate highlighted row whenever he is outside the top three.
