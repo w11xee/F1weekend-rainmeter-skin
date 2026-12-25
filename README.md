@@ -27,3 +27,6 @@ RU
 
 ВАЖНО!!!
 Если у вас проблема, что загрузка информации идет долго или бесконечно, просто выключите и включите скин один или несколько раз. 
+<img width="463" height="744" alt="image" src="https://github.com/user-attachments/assets/026a8726-bb27-44b0-b258-198f5780aa7f" />
+<img width="458" height="741" alt="image" src="https://github.com/user-attachments/assets/c3fc24f7-767d-4d3c-b018-52558630bc6b" />
+
