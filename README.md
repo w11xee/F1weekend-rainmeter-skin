@@ -1,33 +1,24 @@
 # F1weekend-rainmeter-skin
 
 EN
-A Rainmeter skin created entirely with the help of free Z.ai GLM 5.3.
+The project is currently under active development (WIP). It includes information about upcoming Formula 1 race weekends. It contains details such as:
+ - The top 3 drivers by points for the season. 
+ - Weather forecasts for each race (unverified)
+ - Photos of the track layout, along with some information about the track and the race.
+ - Countdown to the next race; currently counting down to the first tests in Bahrain.
 
-It provides information about upcoming Formula 1 Grand Prix weekends.
+The design focuses primarily on the Red Bull team. Max Verstappen is also highlighted in the top 3. Unverified: Max should be highlighted even if he is ranked lower than 3rd in overall points for the season. 
 
-- Displays event dates, session times and weather forecasts. (Weather functionality has not been tested yet, so bugs may occur.)
-- Shows the circuit layout and information for the next or currently ongoing Grand Prix, including the February pre-season tests.
-- Displays the top three drivers in the Drivers' Championship.
-
-The skin features Red Bull Racing-inspired styling, with Max Verstappen highlighted in the Drivers' Championship standings.
-
-**Untested:** Max should also appear in a separate highlighted row whenever he is outside the top three.
-
-**IMPORTANT!!!**
-
-If the information takes a long time to load or gets stuck loading indefinitely, simply unload and reload the skin once or a few times.
+This skin has many bugs; stable versions will be marked separately.
 
 RU
-Написанный полностью через бесплатный Z.ai GLM 5.3 скин для rainmeter
-Внутри него информация о предстоящих гран-при.
- - Показывает дату, время проведения и погоду. (погода не протестирована, так что могут быть баги)
- - Показывает конфигурацию трассы, на которой будет следующий гран при либо текущий, так же учитывает тесты в феврале.
- - Так же показывает первую тройку чемпионата пилотов.
-Стилизован скин под команду RedBull, так же в чемпионате пилотов выделяется Макс Ферстаппен. (Не проверено: Макс должен выделятся на любом другом месте ниже первой тройки)
+Проект находится в статусе активной разработки (WIP). Включает в себя информацию о последующих уикендах формулы 1. Содержит такую информацию как:
+ - Топ 3 список пилотов по очкам в сезоне. 
+ - Отображение прогноза погоды на каждый этап (не проверено)
+ - Фото конфигурации трассы, и немного информации о самой трассе и гонке.
+ - Отсчет до след этапа, в данный момент до первых тестов в Бахрейне.
 
-ВАЖНО!!!
-Если у вас проблема, что загрузка информации идет долго или бесконечно, просто выключите и включите скин один или несколько раз.
+Основной упор дизайна был в сторону команды Red Bull. Так же в топ 3 выделяется Макс Ферстаппен. Не проверено: Макс должен выделятся даже если он находится ниже 3 места по общим очкам за сезон. 
 
-
-<img width="463" height="744" alt="image" src="https://github.com/user-attachments/assets/026a8726-bb27-44b0-b258-198f5780aa7f" /> <img width="458" height="741" alt="image" src="https://github.com/user-attachments/assets/c3fc24f7-767d-4d3c-b018-52558630bc6b" />
+В скине есть множество багов, Стабильные версии будут отдельно помечаться.
 
